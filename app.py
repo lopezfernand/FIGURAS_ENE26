@@ -1,14 +1,10 @@
-print("*** TRIÁNGULO ***")
+import math
 
-base = float(input("Ingresa la base => "))
-altura = float(input("Ingresa la altura => "))
+print("*** CÍRCULO ***")
+radio = float(input("Ingresa el radio => "))
 
-lado1 = float(input("Ingresa el lado 1 => "))
-lado2 = float(input("Ingresa el lado 2 => "))
-lado3 = float(input("Ingresa el lado 3 => "))
-
-area = (base * altura) / 2
-perimetro = lado1 + lado2 + lado3
+area = math.pi * (radio ** 2)
+perimetro = 2 * math.pi * radio
 
 print(f"Área = {area}")
 print(f"Perímetro = {perimetro}")
