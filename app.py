@@ -1,7 +1,15 @@
+def leer_numero(mensaje):
+    while True:
+        valor = input(mensaje)
+        try:
+            return float(valor)
+        except ValueError:
+            print("*** Error: ingresa solo números ***")
+
 print("*** RECTÁNGULO ***")
 
-base = float(input("Ingresa la base => "))
-altura = float(input("Ingresa la altura => "))
+base = leer_numero("Ingresa la base => ")
+altura = leer_numero("Ingresa la altura => ")
 
 area = base * altura
 perimetro = 2 * (base + altura)
